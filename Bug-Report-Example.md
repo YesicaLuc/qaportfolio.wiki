@@ -18,6 +18,7 @@ The request should be made successfully, and the API should respond with the req
 Latitude and longitude values are sent as undefined, causing the API to receive a request with missing or incorrect parameters. Consequently, the API returns an internal server error (status code 500) due to the lack of valid data to process the request. The browser displays the error message in the developer console: "GET https://claroargpre.xygo.com/api/v1/search?lat=undefined&lon=undefined 500 (Internal Server Error)." 
 
 (Screenshot2)
+
 **Please see the attached screenshots for reference.**
 
 **Environment:**
