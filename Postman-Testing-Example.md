@@ -1,6 +1,7 @@
 ##Explanation of Test Scripts in Postman:
 
 As part of showcasing my work, I have formulated two test scripts to demonstrate different scenarios.
+
 ![PostmanScreenshot](https://drive.google.com/file/d/1Wc1R6zhR1E6tbFPE1z51kjbZylKWpRSF/view?usp=sharing)
 
 **1. Successful Response Test (PASS Result):**
