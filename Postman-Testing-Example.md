@@ -23,7 +23,7 @@ Postman collection built against the public [PokeAPI](https://pokeapi.co/) to de
 
 ### How to run it
 
-1. Download [PokeAPI_QA_Testing_Collection.postman_collection.json](https://github.com/YesicaLuc/qaportfolio/blob/main/postman/PokeAPI_QA_Testing_Collection.postman_collection.json) and import it into Postman.
+1. Download [PokeAPI_QA_Testing_Collection.postman_collection.json](https://github.com/YesicaLuc/qaportfolio/blob/main/PokeAPI_QA_Testing_Collection.postman_collection.json) and import it into Postman.
 2. Open the Collection Runner and run the whole collection. No extra environment variables are needed, `baseUrl` is already set on the collection.
 3. Export or capture the Runner result (all tests green) as evidence.
 
